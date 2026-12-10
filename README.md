@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,18,24&height=200&section=header&text=Guilhermy%20Martins&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Eu%20tenho%20ideias%20:D&descAlignY=58&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,18,24&height=200&section=header&text=Guilhermy%20Martins&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Eu%20tenho%20ideias&descAlignY=58&descAlign=50" width="100%" />
 
   <p align="center">
     <a href="https://twitter.com/YGuilhermy"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" /></a>
@@ -14,7 +14,7 @@
 
 Desenvolvedor independente focado em soluções práticas, automação e ferramentas funcionais. Construo desde bots com IA interativa e utilitários para Android/ADB até modding em realidade virtual e controle de hardware local; Tudo o que vier na mente.
 
-- 🤖 Criador da **Hikari**, assistente inteligente integrada ao ecossistema Discord
+- 🤖 Criador da **Hikari**, assistente inteligente integrada ao ecossistema Discord e Whatsapp
 - 🥽 Modding e ferramentas voltadas para Realidade Virtual (Blade & Sorcery: Nomad, Beat Saber, Quest)
 - 🛠️ Utilidades de sistema, streaming de jogos e automações locais
 - 🤖 IA
@@ -59,7 +59,7 @@ Desenvolvedor independente focado em soluções práticas, automação e ferrame
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 Estatísticas
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=yGuilhermy&theme=tokyonight&hide_border=true" width="97%" />
